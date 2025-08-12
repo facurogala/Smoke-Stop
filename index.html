@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Stop Smoke</title>
+  <meta name="theme-color" content="#0ea5e9" />
+  <link rel="manifest" href="./manifest.json" />
+  <link rel="icon" href="./icons/icon-192.png" sizes="192x192" />
+  <link rel="apple-touch-icon" href="./icons/icon-192.png" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <main class="container">
+    <header class="app-header card shadow">
+      <div class="brand">
+        <img src="./icons/icon-192.png" width="48" height="48" alt="Logo" />
+        <div>
+          <h1>Stop Smoke</h1>
+          <p class="muted">life better</p>
+        </div>
+      </div>
+    </header>
+    <section class="card shadow">
+      <h2>Días sin fumar</h2>
+      <div id="counter">0</div>
+      <button id="smokedBtn" class="btn danger">Fumé</button>
+    </section>
+  </main>
+  <script src="./app.js"></script>
+  <script>
+    if ('serviceWorker' in navigator) {
+      window.addEventListener('load', () => {
+        navigator.serviceWorker.register('./sw.js');
+      });
+    }
+  </script>
+</body>
+</html>

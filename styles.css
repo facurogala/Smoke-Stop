@@ -1,0 +1,8 @@
+
+body { font-family: sans-serif; background: linear-gradient(180deg, #0ea5e9, #1e3a8a); color: #fff; margin: 0; }
+.container { padding: 20px; }
+.card { background: rgba(255,255,255,0.1); border-radius: 12px; padding: 20px; margin-bottom: 20px; box-shadow: 0 4px 12px rgba(0,0,0,0.3); }
+h1,h2 { margin: 0; }
+.btn { padding: 10px 20px; border: none; border-radius: 8px; cursor: pointer; font-size: 16px; }
+.btn.danger { background: #ef4444; color: #fff; }
+.muted { color: #cbd5e1; font-size: 14px; }
